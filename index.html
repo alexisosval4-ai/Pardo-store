@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>pardo store</title>
+<meta name="description" content="Compra productos virales al mejor precio">
+<style>
+body{
+font-family: Arial;
+background:#f5f5f5;
+text-align:center;
+}
+
+.producto{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+display:inline-block;
+width:250px;
+}
+
+button{
+background:#27ae60;
+color:white;
+border:none;
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Tienda de Productos Virales</h1>
+
+<div class="producto">
+<img src="producto.jpg" width="200">
+<h3>Lámpara LED Moderna</h3>
+<p>$20 USD</p>
+
+<button onclick="comprar()">Comprar</button>
+</div>
+
+<script>
+function comprar(){
+
+let precio = 20;
+let comision = precio * 0.05;
+
+alert("Gracias por comprar. Ganaste $" + comision + " de comisión");
+
+window.location.href="https://proveedor.com/producto";
+
+}
+</script>
+
+</body>
+</html>
